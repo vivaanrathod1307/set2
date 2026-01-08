@@ -1,0 +1,9 @@
+set1={1,2}
+set2={"Vivaan",5.0,7}
+set3={1,2,3,4,3,2,4}
+list=[1,2,3,4]
+set4=set([1,2,3,4,2,3])
+set4.pop()
+print(set4)
+set_all=(set1,set2,set3)
+print(set_all)
